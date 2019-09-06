@@ -130,7 +130,7 @@ According to the literature reviews and interview data(appendix 1), we created t
 <td colspan="3">5.Final Prototype<td>
 </tr>
 
-<tr><td>13</td> <td>10.21</td> <td><li>Final prototype presentation<ul><li>Complete our final prototype</li><li>Prepare the relevant introducig material</li></ul><li></td></tr>
+<tr><td>13</td> <td>10.21</td> <td><li>Final prototype presentation<ul><li>Complete our final prototype</li><li>Prepare the relevant introducing material<ul><li>Background of our project</li><li>Introduction of our project</li><li>The instruction of prototype</li><li>Etc.</li></ul></li></ul><li></td></tr>
 
 <tr>
 <td colspan="3">In our final step, we will prepare for our final presentation, so we need to prepare some material to explain our concept better. At this stage, our explanation will not only for the experts but also for our common audience, so we need to consider the understandability of our introducing material.<td>
