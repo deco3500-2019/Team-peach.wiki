@@ -176,6 +176,7 @@ My weakness is that I am not good at coding. I only know the basic web design la
 I hope that through this project, I can improve my programming skills and my academic writing skills. And through teamwork, I hope to contribute to my team, so that my team can develop a meaningful application. In design process, I wish I can have a deeper understanding of what I have learned in this course.
 
 _Jia Zhou_
+
 My strength would be focus on user needs analysis and focus on the prototype iteration process. In addition, during the design process, I am familiar with how to portray user images, mine user needs, and output summary and report in stages. I believe that I can prototype and complete prototype testing based on observation and user needs in the team.
 
 My weakness is that I don't know how to implement the prototype function. I am rarely responsible for the code task, which led me to only understand some basic programming languages. I feel that I need to improve my enthusiasm in teamwork for learning to ensure that I can participate in all aspects of this project.
@@ -183,6 +184,7 @@ My weakness is that I don't know how to implement the prototype function. I am r
 I hope that through this project, I can apply the design process I learned in other courses，Improve my prototyping and production capabilities. Through teamwork and learning together, I hope to help each other in the team with other teammates. Also hope that we can compensate each other for the lack of code ability. 
 
 _Tianyi Liu_
+
 I’m interested in the coding parts, like how to actually implement a certain function. Have rich experience in user testing and experts evaluation process(in charge evaluation section in a few project previously).
 
 Weakness including aesthetic design (although accomplish the Graphic Design, I still found that it’s hard for me to design the interface), time planning (always leave a lot of work before deadline).
