@@ -57,103 +57,14 @@ According to the literature reviews and interview data(appendix 1), we created t
  
 #### Plan of Work
 
-Phases
-Week
-Starting date
-Description
-1.Data analysis and idea formation
-5
-(completed)
-8.19
-Team formation
-Team Charter
-Concept Brainstorm
-Concept Draft
-
-6
-(completed)
-8.26
-Team Proposal Presentation
-Feedback Analysis
-Do More Literature Review and supplement interviews
-
-7
-(processing)
-9.2
-Analyze the interview data
-Rebuild concept
-Complete team proposal
-
-2.Initial Requirements & Design
- 
-8
-9.9
-Data supplement
- Interview expert
-Build prototype
-Sketches
-Task flow & user flow
-Aesthetic exploration
-Low fidelity prototype
-Technical exploration
-Learn relevant programing language
-
-9
-9.16
-Stand–ups presentation
-Insights and findings from data
-Reasonable design concept
-Complete the basic interface 
-Prepare the test plan for the future evaluation
-
-3. Prototype & Evaluation
- 
-10
-9.23
-Complete the first prototype
-Complete the evaluation task protocol 
-Find the target audience do the evaluation
-
-Mid-break
-9.30
-Analyze the result of evaluation
-Find more user do the evaluation
-Find the possible changing points in concept and prototype
-
-4. Iteration & Evaluation
- 
-11
-10.8
-Stand-ups presentation
-The description of the evaluation process 
-Evaluation feedback analysis
-Rebuild the original concept
-Consider future prototype test plan
-
-12
-10.14
-Adjust the prototype
-Analyze the feedback from stand-ups
-Do the evaluation and gain feedback
-Iterate the prototype high-efficiently
-
-5. Final Prototype
-13
-10.21
- Final prototype presentation
- Complete our final prototype
-Prepare the relevant introducing material
-Background of our project
-Introduction of our project
-The instruction of prototype
-Etc.
+|**Week**|**Starting date**|
+|----|----|
+|123|<li>123</li><li>234</li>|
 
 
 With the entire semester as the timeline, we designed our millstones in the project, which has certain guiding significance for the development of our later work. However, we also accept the possibility of change. If we encounter difficulties that are too hard to overcome during project implementation period, we will adjust our timetable according to it. Similarly, if we complete a certain step well, we will speed up our overall progress. In addition, we did not subdivide each task into everyone, because we are a team, we should cooperate to complete the task.
-In general, our team has strong design and front-end skills, and we will work together and learn from each other throughout the implementation of the project. We will aim to complete a good project, improve everyone's skills and teamwork.
 
- 
- 
+In general, our team has strong design and front-end skills, and we will work together and learn from each other throughout the implementation of the project. We will aim to complete a good project, improve everyone's skills and teamwork.
 
 
 
@@ -174,6 +85,7 @@ My strength would be design thinking. I would create a lot of ideas in the proce
 My weakness is that I am not good at coding. I only know the basic web design language and Python language, which is not enough for the current project. Also, I am little procrastinating, and I need to have clear deadlines and task divisions, so the cooperation of team is very important to me.
 
 I hope that through this project, I can improve my programming skills and my academic writing skills. And through teamwork, I hope to contribute to my team, so that my team can develop a meaningful application. In design process, I wish I can have a deeper understanding of what I have learned in this course.
+
 
 _Jia Zhou_
 
