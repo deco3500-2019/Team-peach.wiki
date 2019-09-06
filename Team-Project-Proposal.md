@@ -57,9 +57,10 @@ According to the literature reviews and interview data(appendix 1), we created t
  
 #### Plan of Work
 
-|**Week**|**Starting date**|
-|----|----|
-|123|<li>123</li><li>234</li>|
+|**Week**|**Starting date**|**Description**|
+|----|----|----|
+|1.Data analysis and idea formation|
+
 
 
 With the entire semester as the timeline, we designed our millstones in the project, which has certain guiding significance for the development of our later work. However, we also accept the possibility of change. If we encounter difficulties that are too hard to overcome during project implementation period, we will adjust our timetable according to it. Similarly, if we complete a certain step well, we will speed up our overall progress. In addition, we did not subdivide each task into everyone, because we are a team, we should cooperate to complete the task.
