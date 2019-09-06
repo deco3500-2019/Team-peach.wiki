@@ -57,9 +57,85 @@ According to the literature reviews and interview data(appendix 1), we created t
  
 #### Plan of Work
 
-|**Week**|**Starting date**|**Description**|
-|----|----|----|
-|1.Data analysis and idea formation|
+<table>
+<tr>
+<th>Week</th>
+<th>Starting Date</th>
+<th>Description</th>
+</tr>
+
+<tr>
+<td colspan="3">1. Data Analysis and idea formation</td>
+</tr>
+
+<tr>
+<td>5<br>(Completed)</td>
+<td>8.19</td>
+<td><li>Team Formation</li><li>Team Charter</li><li>Concept Brainstorm</li><li>Conceot Draft</li></td>
+</tr>
+
+<tr>
+<td>6<br>(Completed)</td>
+<td>8.26</td>
+<td><li>Team Proposal Presentation</li><li>Feedback Analysis</li><li>Do More Literature Review and supplement interviews</li></td>
+</tr>
+
+<tr>
+<td>7<br>(Progressing)</td>
+<td>9.2</td>
+<td><li>Analyze the interview data</li><li>Rebuild Concept</li><li>Complete team proposal</li></td>
+</tr>
+
+<tr>
+<td colspan="3">We have already done this section, we have explored our domain as comprehensive as possible to gain reasonable data from it. We want our design which is based on valuable and credible research. Thus, we have read academic articles and interviewed our target audience. We also want to find some connections between these two aspects.</td>
+</tr>
+
+<tr>
+<td colspan="3">2. Initial Requirements & Design</td>
+</tr>
+
+<td>8</td> <td>9.9</td> <td><ul><li>Data supplement<ul><li>Interview expert</li><li>Affinity diagram</li></ul></li> <li>Build Prototype<ul><li>Sketches</li><li>Task flow & user flow</li><li>Aesthetic exploration</li><li>Low fidelity prototype</li></ul></li><li>Technical Exploration</li><ul><li>Learn relevant programing language</li></ul></ul></td>
+
+<tr><td>9</td> <td>9.16</td> <td><li>Stand-ups presentation</li><li>Insights and findings from data</li><li>Reasonable design concept</li><li>Complete the basic interface</li><li>Prepare the test plan for the future evaluation</li></td></tr>
+
+<tr>
+<td colspan="3">In this section, we will continue interviewing other experts to gain some supplement data from a professional angle. we will also use the affinity diagram for insight analysis. Through these efforts, we will generate a lot of new ideas, so we need sketches and task flow to initially implement our ideas. In order to get the final, relatively perfect interface, we need continuous drafting and brainstorming.<td>
+</tr>
+
+<tr>
+<td colspan="3">3. Prototype & Evaluation<td>
+</tr>
+
+<tr><td>10</td> <td>9.23</td> <td><li>Complete the prototype</li><li>Complete the evaluation task protocol</li><li>Find the target audience do the evaluation</li></td></tr>
+
+<tr><td>Mid-break</td> <td>9.30</td> <td><li>Analyse the result of evaluation</li><li>Find more user to do the evaluation</li><li>Find the possible changing points in concept and prototype</li></td></tr>
+
+<tr>
+<td colspan="3">Through the previous work, we will have a clear idea of our prototype. At this stage, we will create our original prototype and conduct the feedback analysis. During the early stage, we need to create prototypes and think about what feedback we would like to get through testing, in order to get more meaningful results. By analyzing the test results, we will improve our prototype.<td>
+</tr>
+
+<tr>
+<td colspan="3">4. Iteration & Evaluation<td>
+</tr>
+
+<tr><td>11</td> <td>10.8</td> <td><li>stand-up presentation<ul><li>The description of the evaluation process</li><li>Evaluation feedback analysis</li></ul></li><li>Rebuild tge original concept</li><li>Consider future prototype test plan</li></td></tr>
+
+<tr><td>12</td> <td>10.14</td> <td><li>Adjust the prototype<ul><li>Analyse the feedback from stand-ups</li><li>Do the evaluation and gain feedback</li><li>Iterate the prototype high-efficiency</li></ul></li></td></tr>
+
+<tr>
+<td colspan="3">At this stage, we continue to improve our products through evaluation, we need to find a lot of users to test, and through different methods to get the results of the evaluation and analysis.<td>
+</tr>
+
+<tr>
+<td colspan="3">5.Final Prototype<td>
+</tr>
+
+<tr><td>13</td> <td>10.21</td> <td><li>Final prototype presentation<ul><li>Complete our final prototype</li><li>Prepare the relevant introducig material</li></ul><li></td></tr>
+
+<tr>
+<td colspan="3">In our final step, we will prepare for our final presentation, so we need to prepare some material to explain our concept better. At this stage, our explanation will not only for the experts but also for our common audience, so we need to consider the understandability of our introducing material.<td>
+</tr>
+</table>
 
 
 
