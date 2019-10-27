@@ -115,6 +115,9 @@ main function 2 video
 
 **Pitch**
 
+
+
+
 <img src="https://lh6.googleusercontent.com/Si3W9JfbHsEGCXBxumUDDCmyy0wsu8U7OIyFF2FJPjR7ihLufTmrav6v08SB6bouKAqVufD6AXL7W-e5o_REpKtvpK3GQ8_KsloW1JzKpUNfThutjpMQSWYnw91n0-_jBSjFTbVe" width="45%" />
 <img src="https://lh6.googleusercontent.com/t_jOKJJcH6zAK1rbnfKEUwztvNr5iSlHHUeSHbzWuQMQaZnT2zHn31TcxSZCs2WCTQROeXg8r6dVX6lRAPBw-03HlhE_N5eliC8w-tOY" width="45%" />
 <img src="https://lh5.googleusercontent.com/LkV78C77lFFXUEIuYMfgsBnr-0u7JCU7nDpF20jk00abd1NR-Y4BAhyOTNS5DYXDT3dTu0Dl1Iuv5x0B1_PHZ44aIl79xACSyDzHcCkW" width="45%" />
@@ -133,12 +136,16 @@ help users understand how to interact with the application; at the same time, th
 
 
 **The test plan & Interview For Users at the Showcase**
+
 **1:Do you think our products are useful to you?**
 Looking forward to getting an audience's visual impression of "Happier"
+
 **2:Do you think it is reasonable for the two main functions? why?**
 Want to know if the design of the two main functions has been engaged by the target users，Understand whether the effect of the function has reached our expectations.
+
 **3:In what state will you use it, why?**
 We want to know if in the real life, when will the target users use our application and compare the assumptions we used when designing the product?
+
 **4:What new features do you think are what you need and this application doesn't?**
 According to the feedback from the user test, it is known from the perspective of function to increase the attractiveness of the product and improve the user experience.
 
