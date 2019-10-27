@@ -150,6 +150,12 @@ We want to know if in the real life, when will the target users use our applicat
 According to the feedback from the user test, it is known from the perspective of function to increase the attractiveness of the product and improve the user experience.
 
 
+### Team Member
+Jia Zhou : Team leader, documentation, background research, design visual meterials
+Mengfan Yang: Domain research, evaluation
+Liwen Jin: Design the paper prototype and Hifi Prototype
+Tianyi Liu: Design the interactive porotype
+
 **The Team at the Show Case Time **
 ![](https://lh5.googleusercontent.com/vKp0eAqwcCZT_EUdXBuhaGrQz1Lkmg2PF3Z4ugyoZb0X44tA5eqWEHineXN94-5Widsgw2GfgqSsjIhyJr9LcFWpDJYJcqkzHJf-GfMStjUMnyKMtcfb15fjm7QAukxJZuM-yGQO)
 
