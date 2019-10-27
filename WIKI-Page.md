@@ -1,7 +1,7 @@
 ### Conference Post
 This conference post summarizes the research background; design goals; design process and design results of the team project - “Happier”. Specific work records（research，evaluation） and data（test results） will be covered in detail in other modules. In addition, based on feedback from showcase and user test, we will also make a discussion based on future work and improvements. 
 
-![Imgur](https://imgur.com/a/Nkp4PWc)
+<img src="https://i.imgur.com/p963IZV.jpg">
 
 
 
