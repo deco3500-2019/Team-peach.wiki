@@ -4,6 +4,7 @@ This conference post summarizes the research background; design goals; design pr
 ![Imgur](https://imgur.com/a/Nkp4PWc)
 
 
+
 #### What is “HAPPIER” ? 
 “Happier” is a mobile application designed to help college students value their mental health and solve related problems by sharing experience，community communication and professional consultation. Studies have shown that positive mental health helps to improve students' learning efficiency and creativity. A large number of students have difficulty maintaining healthy mental health due to stress, emotions, and social issues. “Happier” has established a mental service system based on group communication and consulting to provide users with a platform for help. 
 In the community communication module of the platform, users are allowed to create their own information groups to share emotions, experiences to interact with other users. For users who need professional guidance , they can get one-on-one services by posting personal questions. In addition, anonymous will be another feature of the app as we try to use this system to break the barrier and stigma of students seeking spiritual help, which also try to encourage students proactively express emotional problems.
@@ -23,6 +24,8 @@ Mental health problems are very common among college students. According to Unde
 4: Unexpected help due to time, geographical and economic constraints
 5: Rejection of traditional treatment methods and consideration or burden of privacy
 
+<img src="https://lh4.googleusercontent.com/BKZD5QCcSku1wicWYrMTuu979nmKV6wfk1I2Qn6Q0DMILU66S9UbAKVXxnPF7e8sLHrj1NAbshQqEUfm8Sx9FXlO22vU8WN94v6f7jUfa6-orG7Te8do_5Xmxj4R2txiXBo0XUIy"  width="65%"/>
+
 
 
 #### Target Users
@@ -33,6 +36,7 @@ Mental health problems are very common among college students. According to Unde
 
 
 #### How it Works?
+<img src="https://lh4.googleusercontent.com/r6cXaYp3onJDh8Xlf0OdilgnAfCafqlEyFgEIbyrlLID3Yudy68MwURAfvfLbDEBRpAbRn6pZLjAsQHyQnSFmXDzcNcKAEjW-6G863eQKMs07j-1t167z3dC4iivFFl7m9s1VuAJ" width="75%" />
 
 
 The operation process of "Happier" is very simple and convenient, and is mainly composed of two operation parts for the user. 
@@ -40,6 +44,8 @@ The operation process of "Happier" is very simple and convenient, and is mainly 
 2: Secondly, when the user thinks that ordinary conversation and communication are not helpful to them, they can enter the consultation function interface by clicking the switch button at the bottom of the application.This is the user's own space and will receive a response from the consultant soon by requesting assistance. Of course, all messages can choose to anonymously comment and post.
 
 ### Design Process 
+
+![](https://lh6.googleusercontent.com/v0FYzMThUNrLkBAfQLB2M0myyRHDg9dl3z0Y-LxD3XpTO6ljJerbQhks9XBeIvb5xq7iXn5Ojm2qci2H_WXazKjYUb7bXOF1TOLakQtVoCNxDDU6gUnNQDP8E-5IVTh6rI11w9x1)
 
 
 1:Domain Research
@@ -74,11 +80,16 @@ Implement prototype function
 
 
 #### Sketch
-
-
-
+<img src="https://lh3.googleusercontent.com/-_Ttxx6DQAdw3GqfGFQ1vsH0KOWaJ_xy2i-mYarX2u27grJrI0GiqZDFFTIG9ne8Bvat3Rrs7eeW6O3LZZzuZhW5vjkVmaOzobWwwANu" width="20%" />
+<img src="https://lh6.googleusercontent.com/H-6x-iiH0sFvwAU_uJHtLIz3PLym9EwM0hxzku0o_HbqjNpVKpPuqezxNDKS3_c6mmXVxCBOCLn-6SG-V0DCOSfVCXM06tV_bfl0Evth" width="20%" />
+<img src="https://lh3.googleusercontent.com/SPbTUgc5RMYn5dp2Y7h7YE8ct1o5LRPmIrutuhjWwI-KxDUg4EBldrJBNPftm9_Zb_t-yTDKcA5fk5bbc9wON2O8gAJOygkgGwPE48EX" width="20%" />
+<img src="https://lh5.googleusercontent.com/N4tfcoldAf0OM0SuVh8fpTFO5PlY-VLHv9WuH9ZRpEGgOpNK_Ge0Kma7WW8xMounvkMwWXKk7A-PJFhUeKdJcSQEkr96ETWgvTbm1UAM" width="20%" />
+<img src="https://lh6.googleusercontent.com/dap0v5atK7bHSOxIFpSu1XYT2icqZr6YxZsYNjkMDA4RJ9aqdE_E5LG_z9qn0Vv9MV7RT_sczaIJcNZKTCEiWhfbsbezRsE4cUbhZmPq" width="20%" />
+<img src="https://lh4.googleusercontent.com/xC5759Q9VZjxkbyAKnN08l-1SxQcdpxBD71dYFawMbOXZ8G9fttT6tEKLoGuKfp2CttuYMldYYuQ4HlIVzfDkXM4F_1LFY93nHaPiAWS" width="20%" />
 
 #### Interaction flow（digital）
+
+![](https://lh6.googleusercontent.com/ozQmigHdDPiiYpuA1VQVc8V1ulO2lr3sGeWrfv98RwJeGuiWyGpUfO_7Q_mEgNlKjOAIyJCyTQkciX52d6NWybfg8rXV7CqnXPXSYicKy3czgCPRM_QtsUOPleDj0c8yuSD4_xDV)
 
 
 #### What we hope to design in the future？
@@ -94,11 +105,23 @@ Team peach recorded two short videos about the main interaction processes. Durin
 1: User sharing experience, communication platform; 
 2: The process of seeking professional consultation. 
 
-          main Function1 video                    main function 2 video
+<img src="https://lh6.googleusercontent.com/xnzcvScz0wYjsdF7bcKdqJhdMhYvgmYhlfwPwCqg6l0Ah3AvTFJ5PFGwPahYLsN27ZXCjeya-cVTLIhIHxkwWRypLuiGvuU1Bu3YikTz-maVo6NJVwYVWuphKHiPqEhfwn-JIMJz" width="25%" />
+main Function1 video
+<img src="https://lh4.googleusercontent.com/7FAC0JABHzvhwEbZ_o00u0HGE51ZjFaXTeqAEqezzZeD2MF3_V9wBb3kif2HXNH03Zq0dbFn5KgBjgBK4R284kAeYyKMiifS4SGIF5iV0W2m4c_7MU5p8izA4eaZcNzdIuHVaaFQ" width="25%" />
+main function 2 video
+
 
 
 
 **Pitch**
+
+<img src="https://lh6.googleusercontent.com/Si3W9JfbHsEGCXBxumUDDCmyy0wsu8U7OIyFF2FJPjR7ihLufTmrav6v08SB6bouKAqVufD6AXL7W-e5o_REpKtvpK3GQ8_KsloW1JzKpUNfThutjpMQSWYnw91n0-_jBSjFTbVe" width="45%" />
+<img src="https://lh6.googleusercontent.com/t_jOKJJcH6zAK1rbnfKEUwztvNr5iSlHHUeSHbzWuQMQaZnT2zHn31TcxSZCs2WCTQROeXg8r6dVX6lRAPBw-03HlhE_N5eliC8w-tOY" width="45%" />
+<img src="https://lh5.googleusercontent.com/LkV78C77lFFXUEIuYMfgsBnr-0u7JCU7nDpF20jk00abd1NR-Y4BAhyOTNS5DYXDT3dTu0Dl1Iuv5x0B1_PHZ44aIl79xACSyDzHcCkW" width="45%" />
+<img src="https://lh3.googleusercontent.com/Qfuo_yGmWh6ZKqOYpkuZohZ7I2T4gtUZWVbD5rGT_J3YNK0a3nx-WlL_NfxEp7yWYBUu4G-zPsljB2waqQPEkk4SInEKR4P-x3oA515y" width="45%" />
+
+
+
 Throughout the showcase, conference post was used to outline the project's design goals, research areas, users, design process, and final results; short videos would
 help users understand how to interact with the application; at the same time, the team also made pitches in order to the audience quickly learned about "Happier".
 1: What is “Happier” ？
@@ -121,6 +144,7 @@ According to the feedback from the user test, it is known from the perspective o
 
 
 **The Team at the Show Case Time **
+![](https://lh5.googleusercontent.com/vKp0eAqwcCZT_EUdXBuhaGrQz1Lkmg2PF3Z4ugyoZb0X44tA5eqWEHineXN94-5Widsgw2GfgqSsjIhyJr9LcFWpDJYJcqkzHJf-GfMStjUMnyKMtcfb15fjm7QAukxJZuM-yGQO)
 
 
 ### Reference :
