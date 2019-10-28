@@ -1,3 +1,7 @@
+<ol>
+  <li>小标题1</li>
+  <li>2</li>
+  <li>3</li>
 ### Conference Poster
 This conference post summarizes the research background; design goals; design process and design results of the team project - “Happier”. Specific work records（research，evaluation） and data（test results） will be covered in detail in other modules. In addition, based on feedback from showcase and user test, we will also make a discussion based on future work and improvements. 
 
@@ -164,8 +168,7 @@ Tianyi Liu: Design the interactive porotype
 Kadison, R., & DiGeronimo, T. F. (2004). College of the overwhelmed: The campus mental health crisis and what to do about it. San Francisco.
 Browne, Vivienne, Munro, Jonathan, & Cass, Jeremy. (2017). The Mental Health of Australian University Students. JANZSSA, 25(2), 51–62.
 
-
-
+</ol>
 
 
 
