@@ -21,8 +21,11 @@
 [Paper Prototype](https://github.com/deco3500-2019/Team-peach/blob/master/Documnetaries/Paper%20Prototype%20%26%20Description.pdf)
 
 ### High Fidelity Prototype
-1. [Prototype](https://github.com/deco3500-2019/Team-peach/tree/master/File/High%20fidelity%20prototype)
-2. [Description](https://github.com/deco3500-2019/Team-peach/blob/master/Documnetaries/High-Fidelity%20Prototype%20Description.pdf)
+1. [Prototype Screenshots](https://github.com/deco3500-2019/Team-peach/tree/master/File/High%20fidelity%20prototype)
+
+2.[iFrame](ttps://github.com/deco3500-2019/Team-peach/tree/master/Happier)
+
+3. [Description](https://github.com/deco3500-2019/Team-peach/blob/master/Documnetaries/High-Fidelity%20Prototype%20Description.pdf)
 
 ### Interactive Prototype
 1. [Prototype (div on the left)](https://github.com/deco3500-2019/Team-peach/tree/master/Happier)
