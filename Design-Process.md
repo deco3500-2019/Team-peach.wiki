@@ -137,7 +137,7 @@ help users understand how to interact with the application; at the same time, th
 
 
 
-**The test plan & Interview For Users at the Showcase**
+<strong>The test plan & Interview For Users at the Showcase</strong>
 
 **1:Do you think our products are useful to you?**
 Looking forward to getting an audience's visual impression of "Happier"
@@ -153,12 +153,17 @@ According to the feedback from the user test, it is known from the perspective o
 
 
 ### Team Member
+
 Jia Zhou : Team leader, documentation, background research, design visual meterials
+
 Mengfan Yang: Domain research, evaluation
+
 Liwen Jin: Design the paper prototype and Hifi Prototype
+
 Tianyi Liu: Design the interactive porotype
 
-**The Team at the Show Case Time **
+**The Team at the Show Case Time**
+
 ![](https://lh5.googleusercontent.com/vKp0eAqwcCZT_EUdXBuhaGrQz1Lkmg2PF3Z4ugyoZb0X44tA5eqWEHineXN94-5Widsgw2GfgqSsjIhyJr9LcFWpDJYJcqkzHJf-GfMStjUMnyKMtcfb15fjm7QAukxJZuM-yGQO)
 
 
