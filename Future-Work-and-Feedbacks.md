@@ -18,11 +18,11 @@ Team peach summarizes what needs improvement in two aspects: user experience des
 
 **User experience design**
 
-1: Auxiliary record
+### Auxiliary record
 Use the concept of behavioral cognition as an auxiliary recording method to help users alleviate emotional problems and guide users to adjust their status to the target. Such as regularized records; sleep time; emotional state. This part of the user's optional platform should be set up in the prefix section of the community and consulting functions.
-2: Consultant management
+### Consultant management
 It is impossible for a single consultant to provide services to students in the platform. First set the time available for a consulting service. The consultants can share the workload in a shift system. Each consultant communicates with the user in a one-to-one manner during the corresponding working hours. The user can see the consultant's personal qualification information, files and daily working hours and contact details.
-3: Community function specificization, direction
+### Community function specificization, direction
 The main purpose is to manage the community and make the information in the community useful to users. For example: when users enter the community, they can choose to enter the forum to publish their personal experiences, problem which could be talked with others.... You can also choose the travel module and music module that you are interested in, which can help students find a sense of identity and encourage them to join Campus life.
 
 
