@@ -26,5 +26,5 @@ It is impossible for a single consultant to provide services to students in the 
 The main purpose is to manage the community and make the information in the community useful to users. For example: when users enter the community, they can choose to enter the forum to publish their personal experiences, problem which could be talked with others.... You can also choose the travel module and music module that you are interested in, which can help students find a sense of identity and encourage them to join Campus life.
 
 
-##### Implementation
+** Implementation **
 In fact, the prototypes shown on the showcase did not achieve the team's expected results. Our vision is to allow users to actually publish text in the community. Post questions in the consultation platform and get a response from the consultant. Although users can click like and post messages. But this is not a real process but an effect we set.  First, the team needs to validate every function button in the home page. To achieve this we have to create a database that stores the content and comments posted by the user.If we have more time, team peach will try to achieve all the interactive functions. 
